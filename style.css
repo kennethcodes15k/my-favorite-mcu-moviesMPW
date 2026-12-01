@@ -19,6 +19,11 @@
   text-align:center;
   font-size:40px;
   font-family:BentonSans, Arial, sans-serif;
+  font-weight:bold;
+}
+
+.home-page p {
+  font-family:BentonSans, Arial, sans-serif;
 }
 
 @font-face {
