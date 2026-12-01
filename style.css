@@ -1,8 +1,8 @@
-* {
+.home-page * {
   background-color:#ed1d24;
 }
 
-h1 {
+.home-page h1 {
   color:#FFFFFF;
   text-align:center;
   font-size:40px;
