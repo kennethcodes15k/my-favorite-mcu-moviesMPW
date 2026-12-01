@@ -1,7 +1,9 @@
-body {
-  background-color: lightblue;
+* {
+  background-color:#ed1d24;
 }
 
 h1 {
-  color: darkblue;
+  color:#FFFFFF;
+  text-align:center;
+  font-size:40px;
 }
