@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "BentonSans";
+  src: url("bentonsans.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 .home-page {
   background-color:#ed1d24;
 }
@@ -63,12 +71,4 @@
 
 .home-page p {
   font-family:BentonSans, Arial, sans-serif;
-}
-
-@font-face {
-  font-family: "BentonSans";
-  src: url("bentonsans.woff2") format("woff2");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
 }
