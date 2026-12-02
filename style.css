@@ -8,12 +8,14 @@
 
 .home-page {
   background-color:#750000;
-  margin-left: 190px;
+  margin-left: 200px;
+  margin-right: 20px;
 }
 
 .r1s {
   background-color:#2523a2;
-  margin-left: 190px;
+  margin-left: 200px;
+  margin-right: 20px;
 }
 
 .r1s h1 {
@@ -32,7 +34,8 @@
 
 .r2s {
   background-color:#81020e;
-  margin-left: 190px;
+  margin-left: 200px;
+  margin-right: 20px;
 }
 
 .r2s h1 {
@@ -51,7 +54,8 @@
 
 .r3s {
   background-color:#e0a027;
-  margin-left: 190px;
+  margin-left: 200px;
+  margin-right: 20px;
 }
 
 .r3s h1 {
