@@ -8,6 +8,7 @@
 
 .home-page {
   background-color:#750000;
+  margin-left: 190px;
 }
 
 .r1s {
@@ -107,7 +108,4 @@
 }
 .navbar a:hover {
   background-color: #650000;
-}
-.home-page {
-  margin-left: 180px;
 }
