@@ -79,7 +79,11 @@
 }
 
 .home-page p {
-  font-family:BentonSans, Arial, sans-serif;
+  font-family: BentonSans, Arial, sans-serif;
+  text-color: white;
+  text-align: left;
+  text-decoration: none;
+  font-size: 20px;
 }
 
 .navbar {
