@@ -73,7 +73,7 @@
   border-style: solid;
   border-width: 4px;
   border-color: white;
-  padding: 5px;
+  padding: 7px;
   width: fit-content;
   margin: 0 auto;
 }
@@ -83,16 +83,24 @@
 }
 
 .navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 180px;
+  height: 100vh;
   background-color: #600000;
-  overflow: hidden;
+  overflow-x: hidden;
 }
 .navbar a {
-  float: left;
+  display: block;
   color: white;
   padding: 14px 16px;
   text-decoration: none;
-  text-align: center;
+  text-align: left;
 }
 .navbar a:hover {
   background-color: #650000;
+}
+body {
+  margin-left: 180px;
 }
