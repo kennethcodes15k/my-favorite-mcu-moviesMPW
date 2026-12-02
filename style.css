@@ -65,15 +65,17 @@
 }
 
 .home-page h1 {
-  color:#FFFFFF;
-  text-align:center;
-  font-size:50px;
-  font-family:BentonSans, Arial, sans-serif;
-  font-weight:bold;
-  border-style:solid;
-  border-width:4px;
-  border-color:white;
-  padding: 5px 5px 5px 5px;
+  color: #FFFFFF;
+  text-align: center;
+  font-size: 50px;
+  font-family: BentonSans, Arial, sans-serif;
+  font-weight: bold;
+  border-style: solid;
+  border-width: 4px;
+  border-color: white;
+  padding: 5px;
+  width: fit-content;
+  margin: 0 auto;
 }
 
 .home-page p {
