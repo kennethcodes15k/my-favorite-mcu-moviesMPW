@@ -114,3 +114,9 @@
 .navbar a:hover {
   background-color: #650000;
 }
+.mgallery1 {
+  display:flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
